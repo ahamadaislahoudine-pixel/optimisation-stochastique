@@ -9,9 +9,9 @@ Travail réalisé dans le cadre du cours *Advanced / Stochastic Optimization* (M
 
 ## 1. Robbins-Monro : estimer une médiane
 
-La médiane $m$ vérifie $F(m) = 1/2$. On ne connaît pas $F$, mais pour $Y \sim \text{Gamma}(2)$, $\mathbf{1}\{Y < x\}$ est un estimateur sans biais de $F(x)$. L'algorithme
+La médiane $m$ vérifie $F(m) = 1/2$. On ne connaît pas $F$, mais pour $Y \sim \text{Gamma}(2)$, $\mathbf{1}\lbrace Y < x\rbrace $ est un estimateur sans biais de $F(x)$. L'algorithme
 
-$$x_{n+1} = x_n - \gamma_{n+1}\left(\mathbf{1}\{Y_{n+1} < x_n\} - \tfrac12\right), \qquad \gamma_n = \frac{C}{n^a}$$
+$$x_{n+1} = x_n - \gamma_{n+1}\left(\mathbf{1}\lbrace Y_{n+1} < x_n\rbrace  - \tfrac12\right), \qquad \gamma_n = \frac{C}{n^a}$$
 
 converge presque sûrement vers $m$ dès que $\sum \gamma_n = +\infty$ et $\sum \gamma_n^2 < +\infty$, c'est-à-dire $1/2 < a \le 1$.
 
